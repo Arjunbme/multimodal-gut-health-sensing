@@ -1,2 +1,59 @@
-# multimodal-gut-health-sensing
-A biomedical engineering project exploring multimodal contact and wearable sensing approaches for gut health assessment.
+# Multimodal Gut Health Sensing
+
+### A Biomedical Engineering Project Exploring Contact and Wearable Sensing Approaches for Gut Health Assessment
+
+## Project Overview
+This project explores a multimodal sensing system designed to acquire and analyse physiological signals associated with gastrointestinal activity using contact and wearable biomedical sensors.
+
+The prototype integrates four sensing modalities with an ESP32 microcontroller to collect physiological measurements and visualise data through the ThingSpeak IoT platform.
+
+## Objectives
+- Explore multiple sensing modalities for gut health assessment.
+- Acquire physiological signals using biomedical sensors.
+- Integrate sensors with an ESP32 microcontroller.
+- Investigate signal quality, noise and sensor placement challenges.
+- Visualise acquired data through an IoT platform.
+
+## Hardware Components
+
+| Component | Purpose |
+|---|---|
+| ESP32 | Microcontroller and data acquisition |
+| MEMS Digital Microphone (INMP441) | Bowel sound acquisition |
+| Piezoelectric Sensor | Mechanical vibration sensing |
+| EMG Sensor | Abdominal muscle electrical activity |
+| MLX90614 | Infrared temperature measurement |
+| ThingSpeak | IoT data visualisation |
+
+## System Architecture
+The sensors acquire physiological measurements, which are interfaced with the ESP32. The acquired data are transmitted to ThingSpeak for visualisation and monitoring.
+
+## Methodology
+1. Sensor setup and integration.
+2. Sensor calibration and testing.
+3. Physiological signal acquisition.
+4. Noise and interference assessment.
+5. Data transmission using ESP32.
+6. IoT-based data visualisation.
+
+## Technologies
+- Biomedical Instrumentation
+- ESP32
+- Embedded Systems
+- Internet of Things (IoT)
+- ThingSpeak
+- Physiological Signal Acquisition
+
+## Project Scope
+This is an exploratory prototype developed for biomedical engineering research and educational purposes. It is not a clinically validated diagnostic device.
+
+## Future Improvements
+- Improved sensor calibration.
+- Enhanced signal quality and noise reduction.
+- Expanded participant testing.
+- Improved data visualisation and analysis.
+
+## Author
+Arjun Ashokkumar
+
+Biomedical Engineering Graduate
