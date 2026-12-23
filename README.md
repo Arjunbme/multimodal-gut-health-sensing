@@ -1,5 +1,5 @@
 # Multimodal Gut Health Sensing
-
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://gut-motility-calc.preview.emergentagent.com/)
 ### A Biomedical Engineering Project Exploring Contact and Wearable Sensing Approaches for Gut Health Assessment
 
 ## Project Overview
