@@ -57,3 +57,10 @@ This is an exploratory prototype developed for biomedical engineering research a
 Arjun Ashokkumar
 
 Biomedical Engineering Graduate
+## Live Project Demo
+
+Explore the web-based gut motility calculator:
+
+**[Open Gut Motility Calculator](https://gut-motility-calc.preview.emergentagent.com/)**
+
+
