@@ -63,5 +63,5 @@ Explore the web-based gut motility calculator:
 
 **[Open Gut Motility Calculator](https://gut-motility-calc.preview.emergentagent.com/)**
 
-- **Paper PDF:** [88(4824)_2.pdf](./88(4824)_2.pdf)  
+- **Paper PDF:** [88(4824).pdf](./88(4824)_2.pdf)  
   *Overview:* Presents a wearable Velcro abdominal belt integrating a MEMS microphone, piezoelectric sensor, EMG electrodes, and an IR temperature sensor with an ESP32 microcontroller for real-time IoT monitoring via ThingSpeak. Evaluated on 30 healthy young adults (fasting vs. postprandial), the system introduces a PCA-based Gut Analysis Index (GAI) and achieves 99.90% accuracy in distinguishing fasting from post-meal states[cite: 17, 20, 21, 22].
